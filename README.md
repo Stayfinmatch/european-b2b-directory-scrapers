@@ -28,9 +28,13 @@ Curated collection of fast, proxy-free B2B lead generation scrapers by **[SK Dat
 - **[Australia Tax & BAS Agents Scraper (TPB Public Register — 60k+)](https://apify.com/skdatalabs/australia-tax-bas-agents-scraper-tpb-public-register-60k)** — Daily-updated Australian Government TPB register with trading names, addresses, postcodes & states.
 
 | 🇩🇪 Germany | Auditors & Audit Firms (WPK Register, 21k+) | Direct emails, phones, mobiles, websites, managing directors, WPK ID | [Run on Apify](https://apify.com/skdatalabs/germany-auditors-audit-firms-scraper-wpk-register-21k) |
+
 | 🇩🇪 Germany | Doctors, Dentists & Specialists (Arzt-Auskunft, 530k+) | Specialties, phones, emails, websites, insurance type, PLZ, GPS | [Run on Apify](https://apify.com/skdatalabs/germany-doctors-dentists-specialists-scraper-530k) |
+
 | 🇨🇦 Canada (BC) | Lawyers & Law Firms (LSBC Directory, 14.5k+) | Law firms, phones, published emails, addresses, call dates, status | [Run on Apify](https://apify.com/skdatalabs/canada-bc-lawyers-law-firms-scraper-lsbc-14-5k) |
+
 | 🇦🇹 Austria (Vienna) | Doctors & Medical Clinics (Praxisplan ÄKW, 14k+) | Direct emails, phones, mobiles, websites, specialties, insurance, PLZ | [Run on Apify](https://apify.com/skdatalabs/austria-vienna-doctors-clinics-scraper-praxisplan-14k) |
+
 | 🇮🇹 Italy | Financial Agents & Credit Brokers (OAM Register, 10k+) | Certified PEC emails, CEO / legal representative, Partita IVA, addresses | [Run on Apify](https://apify.com/skdatalabs/italy-financial-agents-credit-brokers-scraper-oam-10k) |
 
 Full catalog & live API endpoints: **[apify.com/skdatalabs](https://apify.com/skdatalabs)**
