@@ -1,40 +1,66 @@
-# European B2B Official Directory Scrapers & APIs (UK, DE, FR, NL, CH, AT)
+[github_pages_readme.md](https://github.com/user-attachments/files/35918650/github_pages_readme.md)
+# Official European, UK & Global B2B Directory Scrapers & AI Agent APIs
 
-Curated collection of fast, proxy-free B2B lead generation scrapers by **[SK Data Labs](https://apify.com/skdatalabs)** on Apify Store for official European professional registries and regulated directories. Export clean CSV, Excel, or JSON datasets on demand.
+Curated collection of **25+ fast, zero-proxy B2B lead generation scrapers** by **[SK Data Labs](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs)** on Apify Store for official government & professional registries across **UK, Ireland, Germany, Austria, Switzerland, France, Spain, Italy, Netherlands, Canada, and Australia**. Export clean CSV, Excel, or JSON datasets on demand — ready for **Clay**, **n8n**, **Make**, and **MCP AI Agents**.
 
-## Available European B2B Scrapers
+---
 
-### United Kingdom (UK)
-- **[UK Solicitors & Law Firms Scraper (SRA Register — 200k+)](https://apify.com/skdatalabs/uk-solicitors-law-firms-scraper-sra-register)** — Official SRA regulated law firms & solicitors with emails, phones, websites & practice areas.
-- **[UK Financial Advisers & Mortgage Brokers Scraper (28k+)](https://apify.com/skdatalabs/uk-financial-advisers-mortgage-brokers-scraper-vouchedfor)** — FCA-vetted IFAs, wealth managers & mortgage brokers with phones, ratings & portfolio criteria.
-- **[UK Estate & Letting Agents Scraper (Propertymark)](https://apify.com/skdatalabs/uk-estate-agents-propertymark-scraper)** — Accredited UK estate & letting agencies.
-- **[UK Architects Register Scraper (ARB)](https://apify.com/skdatalabs/uk-architects-register-arb-scraper)** — Official UK Architects Registration Board directory.
-- **[UK Therapists & Counsellors Scraper (BACP)](https://apify.com/skdatalabs/uk-therapists-bacp-directory-scraper)** — Accredited UK therapists & counselling practices.
-- **[UK TrustMark Builders & Tradespeople Scraper (14k+)](https://apify.com/skdatalabs/uk-trustmark-builders-tradespeople-scraper-15-000-firms)** — Government-endorsed UK contractors with TMLN licences, phones, websites & real website emails.
-  - 
-### France (FR)
-- **[France Certified Accountants Scraper (OEC — 31k+)](https://apify.com/skdatalabs/france-experts-comptables-scraper)** — Official *Ordre des Experts-Comptables* firms with phones, emails, websites & LinkedIn URLs.
-- **[France RGE Installers Scraper (ADEME — 60k+)](https://apify.com/skdatalabs/france-rge-installers-scraper-solar-heat-pumps-renovation)** — SIRET-deduplicated solar PV (`QualiPV`), heat pump (`QualiPAC`) & insulation contractors.
+## 🇬🇧 United Kingdom & 🇮🇪 Ireland
 
-### DACH & Benelux (DE, AT, CH, NL)
-- **[Germany Lawyers Scraper (DAV Anwaltauskunft)](https://apify.com/skdatalabs/anwaltauskunft-de-german-lawyers-scraper)** — German Bar Association lawyers & law firms.
-- **[Germany Tax Advisors Scraper (Steuerberater.de)](https://apify.com/skdatalabs/steuerberater-de-scraper)** — Certified German tax advisors (*Steuerberater*).
-- **[Austria Tax Advisors & Auditors Scraper (KSW)](https://apify.com/skdatalabs/austria-ksw-tax-advisors-scraper)** — Official *Kammer der Steuerberater und Wirtschaftsprüfer* registry.
-- **[Switzerland Doctors & Dentists Scraper (Doktor.ch)](https://apify.com/skdatalabs/doktor-ch-swiss-doctors-scraper)** — Swiss medical practices, clinics & specialists.
-- **[Netherlands Lawyers & Law Firms Scraper (NOvA Bar)](https://apify.com/skdatalabs/netherlands-lawyers-law-firms-scraper-nova-bar)** — Dutch *Advocaten* & *Kantoren* with direct emails, phones & websites.
+| Country | Official Registry & Volume | Key B2B Data Fields | Apify Actor |
+|---|---|---|---|
+| 🇬🇧 UK | **Solicitors & Law Firms (SRA Register — 200k+)** | Direct emails, phones, websites, SRA ID, Companies House, staff count | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fuk-solicitors-law-firms-scraper-sra-register) |
+| 🇬🇧 UK | **Pharmacies & Pharmacists (GPhC Register — 100k+)** | 14k+ pharmacies, 75k+ pharmacists, 25k+ technicians, GPhC IDs, addresses, postcodes | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs) |
+| 🇬🇧 UK | **Financial Advisers & Mortgage Brokers (VouchedFor — 28k+)** | FCA-vetted IFAs, wealth managers, phones, ratings & portfolio criteria | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fuk-financial-advisers-mortgage-brokers-scraper-vouchedfor) |
+| 🇬🇧 UK | **TrustMark Builders & Tradespeople (14k+)** | Government-endorsed UK contractors, TMLN licences, phones, websites & emails | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fuk-trustmark-builders-tradespeople-scraper-15-000-firms) |
+| 🇬🇧 UK | **Estate & Letting Agents (Propertymark)** | Accredited UK estate & letting agencies, offices & contacts | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fuk-estate-agents-propertymark-scraper) |
+| 🇬🇧 UK | **Architects Register (ARB)** | Official UK Architects Registration Board directory | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fuk-architects-register-arb-scraper) |
+| 🇬🇧 UK | **Therapists & Counsellors (BACP)** | Accredited UK therapists & counselling practices | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fuk-therapists-bacp-directory-scraper) |
+| 🇮🇪 Ireland | **Solicitors & Law Firms (Law Society of Ireland — 12k+)** | Direct & firm emails, phones, websites, Eircodes, PII insurance & email/phone filters | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs) |
 
-### North America & Asia-Pacific (CA, AU)
-- **[Canada Ontario Lawyers & Paralegals Scraper (LSO — 73k+)](https://apify.com/skdatalabs/canada-ontario-lawyers-paralegals-scraper-lso-73k)** — Official Law Society of Ontario directory with law firm names, direct corporate emails, phones & postal codes.
-- **[Australia Tax & BAS Agents Scraper (TPB Public Register — 60k+)](https://apify.com/skdatalabs/australia-tax-bas-agents-scraper-tpb-public-register-60k)** — Daily-updated Australian Government TPB register with trading names, addresses, postcodes & states.
+## 🇩🇪 🇦🇹 🇨🇭 DACH Region (Germany, Austria, Switzerland)
 
-| 🇩🇪 Germany | Auditors & Audit Firms (WPK Register, 21k+) | Direct emails, phones, mobiles, websites, managing directors, WPK ID | [Run on Apify](https://apify.com/skdatalabs/germany-auditors-audit-firms-scraper-wpk-register-21k) |
+| Country | Official Registry & Volume | Key B2B Data Fields | Apify Actor |
+|---|---|---|---|
+| 🇩🇪 Germany | **Doctors, Dentists & Specialists (Arzt-Auskunft — 530k+)** | Specialties, phones, emails, websites, insurance type (GKV/PKV), PLZ & GPS | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fgermany-doctors-dentists-specialists-scraper-530k) |
+| 🇩🇪 Germany | **Auditors & Audit Firms (WPK Register — 21k+)** | Direct emails, phones, mobiles, websites, managing directors & WPK ID | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fgermany-auditors-audit-firms-scraper-wpk-register-21k) |
+| 🇩🇪 Germany | **Lawyers & Law Firms (DAV Anwaltauskunft)** | German Bar Association licensed attorneys & law firms | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fanwaltauskunft-de-german-lawyers-scraper) |
+| 🇩🇪 Germany | **Tax Advisors (Steuerberater.de)** | Certified German tax advisors (*Steuerberater*) & firms | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fsteuerberater-de-scraper) |
+| 🇦🇹 Austria | **Vienna Doctors & Medical Clinics (Praxisplan ÄKW — 14k+)** | Direct emails, phones, mobiles, websites, specialties, insurance & PLZ | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Faustria-vienna-doctors-clinics-scraper-praxisplan-14k) |
+| 🇦🇹 Austria | **Lawyers & Law Firms (ÖRAK Bar Register — 7k+)** | 100% direct emails, phones, websites, ADVM codes, practice areas & languages | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs) |
+| 🇦🇹 Austria | **Tax Advisors & Auditors (KSW Register)** | Official *Kammer der Steuerberater und Wirtschaftsprüfer* registry | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Faustria-ksw-tax-advisors-scraper) |
+| 🇨🇭 Switzerland | **Lawyers & Law Firms (SAV/FSA Bar Register — 11k+)** | Decoded personal & firm emails, +41 phones, websites, Swiss ZIPs, cantons & languages | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs) |
+| 🇨🇭 Switzerland | **Doctors & Dentists (Doktor.ch)** | Swiss medical practices, clinics & specialists | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fdoktor-ch-swiss-doctors-scraper) |
 
-| 🇩🇪 Germany | Doctors, Dentists & Specialists (Arzt-Auskunft, 530k+) | Specialties, phones, emails, websites, insurance type, PLZ, GPS | [Run on Apify](https://apify.com/skdatalabs/germany-doctors-dentists-specialists-scraper-530k) |
+## 🇫🇷 🇪🇸 🇮🇹 🇳🇱 Western & Southern Europe
 
-| 🇨🇦 Canada (BC) | Lawyers & Law Firms (LSBC Directory, 14.5k+) | Law firms, phones, published emails, addresses, call dates, status | [Run on Apify](https://apify.com/skdatalabs/canada-bc-lawyers-law-firms-scraper-lsbc-14-5k) |
+| Country | Official Registry & Volume | Key B2B Data Fields | Apify Actor |
+|---|---|---|---|
+| 🇫🇷 France | **RGE Solar, Heat Pump & Renovation Installers (ADEME — 60k+)** | SIRET-deduplicated `QualiPV` / `QualiPAC` contractors, direct emails, phones & validity dates | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Ffrance-rge-installers-scraper-solar-heat-pumps-renovation) |
+| 🇫🇷 France | **Certified Accountants (OEC — 31k+)** | Official *Ordre des Experts-Comptables* firms, phones, emails, websites & LinkedIn URLs | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Ffrance-experts-comptables-scraper) |
+| 🇪🇸 Spain | **Insurance Brokers & Agencies (DGSFP Register — 50k+)** | Official CIF/NIF tax IDs, registration keys, addresses, postcodes, provinces & websites | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs) |
+| 🇮🇹 Italy | **Financial Agents & Credit Brokers (OAM Register — 10k+)** | Certified PEC emails, CEO / legal representative, Partita IVA & addresses | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fitaly-financial-agents-credit-brokers-scraper-oam-10k) |
+| 🇳🇱 Netherlands | **Lawyers & Law Firms (NOvA Bar Register)** | Dutch *Advocaten* & *Kantoren* with direct emails, phones & websites | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fnetherlands-lawyers-law-firms-scraper-nova-bar) |
 
-| 🇦🇹 Austria (Vienna) | Doctors & Medical Clinics (Praxisplan ÄKW, 14k+) | Direct emails, phones, mobiles, websites, specialties, insurance, PLZ | [Run on Apify](https://apify.com/skdatalabs/austria-vienna-doctors-clinics-scraper-praxisplan-14k) |
+## 🇨🇦 🇦🇺 North America & Asia-Pacific
 
-| 🇮🇹 Italy | Financial Agents & Credit Brokers (OAM Register, 10k+) | Certified PEC emails, CEO / legal representative, Partita IVA, addresses | [Run on Apify](https://apify.com/skdatalabs/italy-financial-agents-credit-brokers-scraper-oam-10k) |
+| Country | Official Registry & Volume | Key B2B Data Fields | Apify Actor |
+|---|---|---|---|
+| 🇨🇦 Canada (ON) | **Ontario Lawyers & Paralegals (LSO — 73k+)** | Law firm names, direct corporate emails, phones & postal codes | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fcanada-ontario-lawyers-paralegals-scraper-lso-73k) |
+| 🇨🇦 Canada (BC) | **British Columbia Lawyers & Law Firms (LSBC — 14.5k+)** | Law firms, phones, published emails, addresses, call dates & status | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fcanada-bc-lawyers-law-firms-scraper-lsbc-14-5k) |
+| 🇦🇺 Australia | **Tax & BAS Agents (TPB Public Register — 60k+)** | Daily-updated Australian Government TPB register, trading names, postcodes & states | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Faustralia-tax-bas-agents-scraper-tpb-public-register-60k) |
 
-Full catalog & live API endpoints: **[apify.com/skdatalabs](https://apify.com/skdatalabs)**
+---
+
+## ⚡ Live x402 AI Agent APIs (USDC on Base — Zero API Keys)
+
+Pay-per-request HTTP APIs discoverable on **Coinbase Agentic Market (x402 v2)**:
+- **[Polymarket 5m/15m Alpha, CLOB Slippage \& Kalshi Arbitrage API](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FStayfinmatch%2Fpolymarket-intel-x402)** (`$0.005–$0.01` USDC) — Real-time 1-minute CLOB candles, L2 orderbook depth & cross-exchange arbitrage (`https://polymarket-intel-x402.injured187.workers.dev`).
+- **[France RGE ADEME Verification \& Installers API](https://www.google.com/search?q=https%3A%2F%2Ffrance-rge-x402.injured187.workers.dev)** (`$0.02–$0.03` USDC) — Live French SIRET RGE certification lookup & contractor search.
+
+## 📊 Free B2B Sample Datasets (Kaggle)
+Download free 200-row CSV samples (Germany Doctors, UK SRA Law Firms, France RGE Installers) on **[kaggle.com/stefankachevskii](https://www.google.com/search?q=https%3A%2F%2Fwww.kaggle.com%2Fstefankachevskii)**.
+
+---
+
+Full live catalog & MCP-ready endpoints: **[apify.com/skdatalabs](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs)**
