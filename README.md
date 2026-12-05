@@ -1,16 +1,14 @@
-[github_pages_readme.md](https://github.com/user-attachments/files/35918650/github_pages_readme.md)
+[github_pages_readme.md](https://github.com/user-attachments/files/35922149/github_pages_readme.md)
 # Official European, UK & Global B2B Directory Scrapers & AI Agent APIs
 
-Curated collection of **25+ fast, zero-proxy B2B lead generation scrapers** by **[SK Data Labs](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs)** on Apify Store for official government & professional registries across **UK, Ireland, Germany, Austria, Switzerland, France, Spain, Italy, Netherlands, Canada, and Australia**. Export clean CSV, Excel, or JSON datasets on demand — ready for **Clay**, **n8n**, **Make**, and **MCP AI Agents**.
-
----
+Curated collection of **25 fast, zero-proxy B2B lead generation scrapers** and **autonomous DeFi / Prediction Market APIs** by **[SK Data Labs](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs)**. Built directly on official government & regulated professional registries across **UK, Ireland, Germany, Austria, Switzerland, France, Spain, Italy, Netherlands, Canada, and Australia**. Export clean CSV, Excel, or JSON datasets on demand — ready for **Clay**, **n8n**, **Make**, and **MCP / x402 / ACP AI Agents**.
 
 ## 🇬🇧 United Kingdom & 🇮🇪 Ireland
 
 | Country | Official Registry & Volume | Key B2B Data Fields | Apify Actor |
 |---|---|---|---|
 | 🇬🇧 UK | **Solicitors & Law Firms (SRA Register — 200k+)** | Direct emails, phones, websites, SRA ID, Companies House, staff count | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fuk-solicitors-law-firms-scraper-sra-register) |
-| 🇬🇧 UK | **Pharmacies & Pharmacists (GPhC Register — 100k+)** | 14k+ pharmacies, 75k+ pharmacists, 25k+ technicians, GPhC IDs, addresses, postcodes | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs) |
+| 🇬🇧 UK | **Pharmacies & Pharmacists (GPhC Register — 100k+)** | 14k+ pharmacies, 75k+ pharmacists, 25k+ technicians, GPhC IDs, addresses, postcodes | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fuk-pharmacies-pharmacists-scraper-gphc-register-100k) |
 | 🇬🇧 UK | **Financial Advisers & Mortgage Brokers (VouchedFor — 28k+)** | FCA-vetted IFAs, wealth managers, phones, ratings & portfolio criteria | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fuk-financial-advisers-mortgage-brokers-scraper-vouchedfor) |
 | 🇬🇧 UK | **TrustMark Builders & Tradespeople (14k+)** | Government-endorsed UK contractors, TMLN licences, phones, websites & emails | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fuk-trustmark-builders-tradespeople-scraper-15-000-firms) |
 | 🇬🇧 UK | **Estate & Letting Agents (Propertymark)** | Accredited UK estate & letting agencies, offices & contacts | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fuk-estate-agents-propertymark-scraper) |
@@ -50,17 +48,16 @@ Curated collection of **25+ fast, zero-proxy B2B lead generation scrapers** by *
 | 🇨🇦 Canada (BC) | **British Columbia Lawyers & Law Firms (LSBC — 14.5k+)** | Law firms, phones, published emails, addresses, call dates & status | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Fcanada-bc-lawyers-law-firms-scraper-lsbc-14-5k) |
 | 🇦🇺 Australia | **Tax & BAS Agents (TPB Public Register — 60k+)** | Daily-updated Australian Government TPB register, trading names, postcodes & states | [Run on Apify](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs%2Faustralia-tax-bas-agents-scraper-tpb-public-register-60k) |
 
----
+## ⚡ Autonomous AI Agent APIs (Coinbase x402 & Virtuals Protocol ACP)
 
-## ⚡ Live x402 AI Agent APIs (USDC on Base — Zero API Keys)
+Zero-key USDC micropayment endpoints and on-chain escrow services on **Base Mainnet (`eip155:8453`)**:
 
-Pay-per-request HTTP APIs discoverable on **Coinbase Agentic Market (x402 v2)**:
-- **[Polymarket 5m/15m Alpha, CLOB Slippage \& Kalshi Arbitrage API](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FStayfinmatch%2Fpolymarket-intel-x402)** (`$0.005–$0.01` USDC) — Real-time 1-minute CLOB candles, L2 orderbook depth & cross-exchange arbitrage (`https://polymarket-intel-x402.injured187.workers.dev`).
-- **[France RGE ADEME Verification \& Installers API](https://www.google.com/search?q=https%3A%2F%2Ffrance-rge-x402.injured187.workers.dev)** (`$0.02–$0.03` USDC) — Live French SIRET RGE certification lookup & contractor search.
+- **[Polymarket 5m/15m Alpha, CLOB Slippage \& Kalshi Arbitrage x402 API](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FStayfinmatch%2Fpolymarket-intel-x402)** (`$0.005–$0.01` USDC per request) — Live 1-minute CLOB candles, L2 orderbook execution slippage & cross-exchange Polymarket vs. Kalshi arbitrage (`https://polymarket-intel-x402.injured187.workers.dev`).
+- **[France RGE ADEME Verification \& Installers x402 API](https://www.google.com/search?q=https%3A%2F%2Ffrance-rge-x402.injured187.workers.dev)** (`$0.02–$0.03` USDC per request) — Instant French SIRET RGE certification lookup & contractor search.
+- **SK Quant & Alpha Desk (Virtuals Protocol ACP v2)** (`0xf5028c6e70caeb95e336ed9fd8c0106de6620ff0` on Base) — On-chain USDC escrow provider offering `token_rug_check_pro` (`$0.02`), `polymarket_5m_alpha` (`$0.05`), `defi_yield_scanner` (`$0.05`), `polymarket_kalshi_arbitrage` (`$0.10`), and unlimited 7d/30d passes (`$3` / `$9`).
 
-## 📊 Free B2B Sample Datasets (Kaggle)
-Download free 200-row CSV samples (Germany Doctors, UK SRA Law Firms, France RGE Installers) on **[kaggle.com/stefankachevskii](https://www.google.com/search?q=https%3A%2F%2Fwww.kaggle.com%2Fstefankachevskii)**.
+## 📊 Free Open B2B Sample Datasets (Kaggle)
 
----
+Download verified 200-row CSV samples (Germany Doctors & Clinics, UK SRA Law Firms, France RGE Installers) on **[kaggle.com/stefankachevskii](https://www.google.com/search?q=https%3A%2F%2Fwww.kaggle.com%2Fstefankachevskii)**.
 
 Full live catalog & MCP-ready endpoints: **[apify.com/skdatalabs](https://www.google.com/search?q=https%3A%2F%2Fapify.com%2Fskdatalabs)**
