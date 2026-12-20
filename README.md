@@ -1,3 +1,5 @@
+> **Direct Zero-Apify Access (CSV Packs, Clay & Claude/ChatGPT MCP):** Pull all 46 official US, UK & EU registries directly via **[api.skdatalabs.com/packs](https://api.skdatalabs.com/packs)**, **[Clay 1-Click Hub](https://api.skdatalabs.com/clay)**, or Remote MCP `https://api.skdatalabs.com/mcp/b2b` (no `APIFY_TOKEN` required!).
+
 [github_pages_readme.md](https://github.com/user-attachments/files/35922149/github_pages_readme.md)
 # Official European, UK & Global B2B Directory Scrapers & AI Agent APIs
 
